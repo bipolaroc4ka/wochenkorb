@@ -1,0 +1,44 @@
+[
+ {
+  "id": "aldi",
+  "name": "Aldi Nord",
+  "kind": "discounter",
+  "priceFactor": 1.0
+ },
+ {
+  "id": "lidl",
+  "name": "Lidl",
+  "kind": "discounter",
+  "priceFactor": 1.0
+ },
+ {
+  "id": "netto",
+  "name": "Netto",
+  "kind": "discounter",
+  "priceFactor": 1.02
+ },
+ {
+  "id": "penny",
+  "name": "Penny",
+  "kind": "discounter",
+  "priceFactor": 1.04
+ },
+ {
+  "id": "kaufland",
+  "name": "Kaufland",
+  "kind": "supermarket",
+  "priceFactor": 1.06
+ },
+ {
+  "id": "edeka",
+  "name": "Edeka",
+  "kind": "supermarket",
+  "priceFactor": 1.18
+ },
+ {
+  "id": "rewe",
+  "name": "Rewe",
+  "kind": "supermarket",
+  "priceFactor": 1.2
+ }
+]

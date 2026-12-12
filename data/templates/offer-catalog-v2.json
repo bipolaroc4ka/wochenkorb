@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "catalogs": {
+    "aldi": {
+      "label": "ALDI Nord Angebote — Beispiel",
+      "asOf": "2026-12-11",
+      "source": "https://www.aldi-nord.de/angebote.html",
+      "note": "Замените пример реальными данными из проверяемого источника.",
+      "items": {
+        "butter": {
+          "price": 1.19,
+          "packSize": 250,
+          "item": "Butter 250 g",
+          "url": "https://www.aldi-nord.de/",
+          "exact": true,
+          "validFrom": "2026-12-11",
+          "until": "2026-12-17",
+          "brand": "Beispielmarke",
+          "regularPrice": 1.49,
+          "offer": true
+        }
+      }
+    }
+  }
+}

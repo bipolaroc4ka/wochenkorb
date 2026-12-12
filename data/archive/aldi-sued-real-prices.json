@@ -1,0 +1,285 @@
+{
+ "label": "Исторические данные Aldi Süd — не использовать для Aldi Nord",
+ "asOf": "2026-12-11",
+ "source": "aldi-sued.de (категории каталога, страницы получены 6–11.12.2026)",
+ "note": "Архивный набор цен Aldi Süd. Не применяется к Aldi Nord и не участвует в расчётах магазинов Вупперталя.",
+ "items": {
+  "spaghetti": {
+   "price": 0.59,
+   "packSize": 500,
+   "item": "Cucina Spaghetti vegan 500 g",
+   "url": "https://www.aldi-sued.de/produkte/nudeln-reis-huelsenfruechte/huelsenfruechte-getreide/k/1588161425467120",
+   "exact": true
+  },
+  "penne": {
+   "price": 0.59,
+   "packSize": 500,
+   "item": "Cucina Penne vegan 500 g",
+   "url": "https://www.aldi-sued.de/produkte/nudeln-reis-huelsenfruechte/huelsenfruechte-getreide/k/1588161425467120",
+   "exact": true
+  },
+  "reis": {
+   "price": 1.39,
+   "packSize": 1000,
+   "item": "Bon-Ri Parboiled Reis 1 kg",
+   "url": "https://www.aldi-sued.de/produkte/nudeln-reis-huelsenfruechte/reis/k/1588161425467117",
+   "exact": true
+  },
+  "haferflocken": {
+   "price": 0.85,
+   "packSize": 500,
+   "item": "Nur Nur Natur Bio-Haferflocken zart 500 g",
+   "url": "https://www.aldi-sued.de/produkte/backwaren-aufstriche-cerealien/muesli-cornflakes/k/1588161425467109",
+   "exact": true
+  },
+  "rote_linsen": {
+   "price": 1.45,
+   "packSize": 500,
+   "item": "Bio-Hülsenfrüchte Rote Linsen 500 g",
+   "url": "https://www.aldi-sued.de/produkte/nudeln-reis-huelsenfruechte/huelsenfruechte-getreide/k/1588161425467120",
+   "exact": true
+  },
+  "braune_linsen": {
+   "price": 1.45,
+   "packSize": 500,
+   "item": "Bio-Hülsenfrüchte Berglinsen 500 g",
+   "url": "https://www.aldi-sued.de/produkte/nudeln-reis-huelsenfruechte/huelsenfruechte-getreide/k/1588161425467120",
+   "exact": true
+  },
+  "mehl": {
+   "price": 0.59,
+   "packSize": 1000,
+   "item": "Back Family Weizenmehl Type 405 1 kg",
+   "url": "https://www.aldi-sued.de/produkte/backzutaten-mehl-zucker/mehl/k/1588161425467159",
+   "exact": true
+  },
+  "zucker": {
+   "price": 1.39,
+   "packSize": 1000,
+   "item": "Diadem Würfelzucker 1 kg (обычного сахара-песка в выдаче нет)",
+   "url": "https://www.aldi-sued.de/produkte/backzutaten-mehl-zucker/zucker-suessungsmittel/k/1588161425467160",
+   "exact": false
+  },
+  "sonnenblumenoel": {
+   "price": 1.45,
+   "packSize": 500,
+   "item": "Bio Sonnenblumenöl 500 ml",
+   "url": "https://www.aldi-sued.de/produkte/saucen-oele-gewuerze/essig-oel/k/1588161425467129",
+   "exact": true
+  },
+  "olivenoel": {
+   "price": 3.99,
+   "packSize": 500,
+   "item": "Bellasan Olivenöl Extra Nativ 500 ml (акционный товар)",
+   "url": "https://www.aldi-sued.de/produkte/saucen-oele-gewuerze/essig-oel/k/1588161425467129",
+   "exact": true
+  },
+  "paprikapulver": {
+   "price": 0.75,
+   "packSize": 50,
+   "item": "Le Gusto Paprika edelsüß gemahlen 50 g",
+   "url": "https://www.aldi-sued.de/produkte/saucen-oele-gewuerze/gewuerze-frische-kraeuter/k/1588161425467132",
+   "exact": true
+  },
+  "curry": {
+   "price": 0.95,
+   "packSize": 60,
+   "item": "Le Gusto Curry gemahlen 60 g",
+   "url": "https://www.aldi-sued.de/produkte/saucen-oele-gewuerze/gewuerze-frische-kraeuter/k/1588161425467132",
+   "exact": true
+  },
+  "sojasauce": {
+   "price": 1.39,
+   "packSize": 250,
+   "item": "Asia Green Garden Soja-Sauce Classic 250 ml",
+   "url": "https://www.aldi-sued.de/produkte/asiatische-vielfalt/k/1588161426583078",
+   "exact": true
+  },
+  "tomatenmark": {
+   "price": 0.89,
+   "packSize": 200,
+   "item": "King's Crown Tomatenmark 200 g",
+   "url": "https://www.aldi-sued.de/produkte/konserven-fertiggerichte/gemuesekonserven/k/1588161425467137",
+   "exact": true
+  },
+  "dosentomaten": {
+   "price": 0.65,
+   "packSize": 500,
+   "item": "King's Crown Passierte Tomaten 500 g (стückige в выдаче нет — аналог)",
+   "url": "https://www.aldi-sued.de/produkte/konserven-fertiggerichte/gemuesekonserven/k/1588161425467137",
+   "exact": false
+  },
+  "kidneybohnen": {
+   "price": 0.69,
+   "packSize": 255,
+   "item": "King's Crown Rote Kidney Bohnen 255 g",
+   "url": "https://www.aldi-sued.de/produkte/konserven-fertiggerichte/gemuesekonserven/k/1588161425467137",
+   "exact": true
+  },
+  "mais": {
+   "price": 0.89,
+   "packSize": 285,
+   "item": "King's Crown Sonnenmais 285 g",
+   "url": "https://www.aldi-sued.de/produkte/konserven-fertiggerichte/gemuesekonserven/k/1588161425467137",
+   "exact": true
+  },
+  "thunfisch": {
+   "price": 1.29,
+   "packSize": 150,
+   "item": "Almare Thunfischfilet in eigenem Saft 150 g",
+   "url": "https://www.aldi-sued.de/produkte/konserven-fertiggerichte/fischkonserven/k/1588161425467136",
+   "exact": true
+  },
+  "kokosmilch": {
+   "price": 1.19,
+   "packSize": 400,
+   "item": "Asia Green Garden Kokosnussmilch 400 ml",
+   "url": "https://www.aldi-sued.de/produkte/asiatische-vielfalt/k/1588161426583078",
+   "exact": true
+  },
+  "erdnussbutter": {
+   "price": 1.7,
+   "packSize": 340,
+   "item": "Grandessa Erdnusscreme 340 g",
+   "url": "https://www.aldi-sued.de/produkte/backwaren-aufstriche-cerealien/nuss-schokocreme/k/1588161425467113",
+   "exact": true
+  },
+  "brot": {
+   "price": 0.99,
+   "packSize": 500,
+   "item": "Goldähren Das Milde 500 g (хлеба 750 г в выдаче нет — аналог)",
+   "url": "https://www.aldi-sued.de/produkte/backwaren-aufstriche-cerealien/brot/k/1588161425467102",
+   "exact": false
+  },
+  "eier": {
+   "price": 2.99,
+   "packSize": 10,
+   "item": "Landfreude Eier Freilandhaltung 10 Stück",
+   "url": "https://www.aldi-sued.de/produkte/milchprodukte-eier/eier/k/1588161425467100",
+   "exact": true
+  },
+  "magerquark": {
+   "price": 1.19,
+   "packSize": 500,
+   "item": "Milsani Speisequark Magerstufe 500 g",
+   "url": "https://www.aldi-sued.de/produkte/milchprodukte-eier/speisequark/k/1588161425467095",
+   "exact": true
+  },
+  "milch": {
+   "price": 0.85,
+   "packSize": 1000,
+   "item": "Milsani Frische Milch 1,5 % 1 l",
+   "url": "https://www.aldi-sued.de/produkte/milchprodukte-eier/milch/k/1588161425467094",
+   "exact": true
+  },
+  "butter": {
+   "price": 0.99,
+   "packSize": 250,
+   "item": "Milsani Deutsche Markenbutter 250 g",
+   "url": "https://www.aldi-sued.de/produkte/milchprodukte-eier/butter-margarine/k/1588161425467099",
+   "exact": true
+  },
+  "gouda": {
+   "price": 1.65,
+   "packSize": 250,
+   "item": "Hofburger Gouda jung 250 g",
+   "url": "https://www.aldi-sued.de/produkte/kaese/schnittkaese/k/1588161425467084",
+   "exact": true
+  },
+  "joghurt": {
+   "price": 0.79,
+   "packSize": 500,
+   "item": "Milsani Fettarmer Joghurt mild 500 g",
+   "url": "https://www.aldi-sued.de/produkte/milchprodukte-eier/naturjoghurt-skyr/k/1588161425467097",
+   "exact": true
+  },
+  "sahne": {
+   "price": 0.89,
+   "packSize": 200,
+   "item": "Milsani Schlagsahne 200 g (≈ 200 мл)",
+   "url": "https://www.aldi-sued.de/produkte/milchprodukte-eier/sahne-schmand-creme-fraiche/k/1588161425467098",
+   "exact": true
+  },
+  "feta": {
+   "price": 1.59,
+   "packSize": 250,
+   "item": "Lyttos Hirtenkäse 250 g (фета-подобный)",
+   "url": "https://www.aldi-sued.de/produkte/kaese/feta-hirtenkaese/k/1588161425467087",
+   "exact": false
+  },
+  "spinat_tk": {
+   "price": 2.69,
+   "packSize": 750,
+   "item": "Bio-Gemüsesortiment Blattspinat 750 g (TK)",
+   "url": "https://www.aldi-sued.de/produkte/tiefkuehlung/tk-gemuese/k/1588161425467150",
+   "exact": true
+  },
+  "erbsen_tk": {
+   "price": 2.39,
+   "packSize": 1000,
+   "item": "All Seasons Gemüsesortiment Erbsen 1 kg (TK)",
+   "url": "https://www.aldi-sued.de/produkte/tiefkuehlung/tk-gemuese/k/1588161425467150",
+   "exact": true
+  },
+  "brokkoli_tk": {
+   "price": 2.69,
+   "packSize": 750,
+   "item": "Bio-Gemüsesortiment Broccoli 750 g (TK)",
+   "url": "https://www.aldi-sued.de/produkte/tiefkuehlung/tk-gemuese/k/1588161425467150",
+   "exact": true
+  },
+  "fischstaebchen": {
+   "price": 2.99,
+   "packSize": 450,
+   "item": "Golden Seafood Fischstäbchen 450 g (TK)",
+   "url": "https://www.aldi-sued.de/produkte/tiefkuehlung/tk-fisch-meeresfruechte/k/1588161425467143",
+   "exact": true
+  },
+  "haehnchenbrust": {
+   "price": 6.79,
+   "packSize": 600,
+   "item": "Meine Metzgerei Hähnchen-Brustfilet 600 g",
+   "url": "https://www.aldi-sued.de/produkte/fleisch-fisch/gefluegel/k/1588161425467059",
+   "exact": true
+  },
+  "hackfleisch": {
+   "price": 4.99,
+   "packSize": 500,
+   "item": "Meine Metzgerei Hackfleisch gemischt 500 g",
+   "url": "https://www.aldi-sued.de/produkte/fleisch-fisch/hackfleisch/k/1588161425467061",
+   "exact": true
+  },
+  "apfel": {
+   "price": 1.59,
+   "packSize": 1000,
+   "item": "Äpfel süß-säuerlich 1 kg — акция недели",
+   "url": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+   "exact": true,
+   "until": "2026-12-12"
+  },
+  "gurke": {
+   "price": 0.59,
+   "packSize": 400,
+   "item": "Gurke, Stück — акция недели (≈ 400 г)",
+   "url": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+   "exact": false,
+   "until": "2026-12-12"
+  },
+  "paprika": {
+   "price": 1.75,
+   "packSize": 500,
+   "item": "Paprika rot lose 3,49 €/kg → 500 g — акция недели",
+   "url": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+   "exact": false,
+   "until": "2026-12-12"
+  },
+  "zwiebeln": {
+   "price": 1.59,
+   "packSize": 1000,
+   "item": "Bio Speisezwiebeln gelb 750 g, 1,19 € (1,59 €/kg) — акция недели",
+   "url": "https://www.aldi-sued.de/produkte/wochenangebote/frischeprodukte-im-angebot/k/1588161427299187",
+   "exact": false,
+   "until": "2026-12-12"
+  }
+ }
+}

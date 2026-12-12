@@ -1,0 +1,44 @@
+{
+  "aldi": {
+    "label": "ALDI Nord — Angebote 07.12.–12.12.2026",
+    "asOf": "2026-12-11",
+    "source": "https://www.aldi-nord.de/angebote.html",
+    "note": "Официальные предложения ALDI Nord на 07.12–12.12.2026. Это национальная страница сети, а не подтверждение наличия конкретного товара в отдельном филиале Вупперталя. Все три позиции сопоставлены с общими продуктами каталога как аналоги, а не идентичные SKU.",
+    "items": {
+      "butter": {
+        "price": 0.99,
+        "packSize": 250,
+        "item": "WEIHENSTEPHAN Butter, 250-g-Packung",
+        "url": "https://www.aldi-nord.de/produkt/butter-9362.html",
+        "exact": false,
+        "until": "2026-12-12",
+        "validFrom": "2026-12-07",
+        "brand": "WEIHENSTEPHAN",
+        "offer": true
+      },
+      "banane": {
+        "price": 1.59,
+        "packSize": 1000,
+        "item": "BIO Bananen, Fairtrade, lose Ware, kg-Preis",
+        "url": "https://www.aldi-nord.de/produkt/bananen-fairtrade-6307.html",
+        "exact": false,
+        "until": "2026-12-12",
+        "validFrom": "2026-12-07",
+        "brand": "ALDI Nord BIO / Fairtrade",
+        "offer": true
+      },
+      "zwiebeln": {
+        "price": 0.99,
+        "packSize": 1000,
+        "item": "Zwiebeln rot, 1-kg-Netz",
+        "url": "https://www.aldi-nord.de/produkt/zwiebeln-rot-1026209.html",
+        "exact": false,
+        "until": "2026-12-12",
+        "validFrom": "2026-12-07",
+        "brand": "ALDI Nord",
+        "regularPrice": 1.29,
+        "offer": true
+      }
+    }
+  }
+}

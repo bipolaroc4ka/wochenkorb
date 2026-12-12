@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "overrides": {
+    "aldi": {
+      "butter": 0.99
+    }
+  },
+  "unavailable": {
+    "aldi": []
+  }
+}
